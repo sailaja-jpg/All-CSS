@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* FIRST LETTER */
+        P::first-letter{
+            color:red;
+        }
+        p::first-line{
+            color:blue
+        }
+        p::before{
+            content:"NOTED:";
+        }
+        P::after{
+            content:"@CSS";
+            color:aqua;
+                }
+        p::selection{
+            color: gold;
+        }
+       ol li::marker{
+            color: deeppink;
+        }
+          /* .frontend.li::marker{
+            color: rgb(20, 220, 97);
+         }  */
+         /* output balance */
+         h1::marker{
+            content:"@"
+            color:attr()"brown";
+         }
+          
+            
+    </style>
+</head>
+<body>
+    <h1>i got marked</h1>
+  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Tenetur, nihil enim eum itaque dolorum placeat aspernatur inventore! Consequuntur, soluta! Molestias consequuntur vel distinctio provident totam quisquam reiciendis? Ea, facilis veniam.</p>
+   <ul><li>HII</li>
+    <li>helloo</li>
+    <li> Good evening</li>
+    </ul>
+<ol class="frontend" >
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JAVA</li>
+    <li>JAVASCRIPT</li>
+    
+</ol>
+</body>
+</html>

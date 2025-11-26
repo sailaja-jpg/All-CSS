@@ -1,0 +1,21 @@
+p{
+        color:blue;
+     }
+     /* 2.grouping */
+      h1,h1{
+        color:green;
+      }
+      /* 3.universal */
+*{font-size:25px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;}
+/* 4.ID selector */
+#special{
+    background-color: maroon;
+    border: 0cqi;
+
+}
+/* 5.class */
+.highlight{
+    color:red;
+    font-weight:bold;
+}

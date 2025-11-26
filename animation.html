@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            width:80%;
+            height:50px;
+            background-color: lightblue;
+            border:5px solid black;
+            padding:1px;
+            margin:20px;
+            border-radius:20px;
+        }
+        .box{
+            height:100px;
+            width:100px;
+            background-color: brown;
+            border-radius: 5px;
+            /* position:relative; */
+            transition-duration:5s; 
+            animation-name:moveBox;
+            animation-duration:4s;
+            /* animation-delay:2s; */
+            animation-timing-function:ease-in-out;
+            animation-direction:alternate;
+            animation-iteration-count:5;
+
+        }
+        @keyframes moveBox{
+        
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+    
+    </style>
+</head>
+<body>
+    <h2>animation+css example</h2>
+<div class="container">
+    <div class="box"></div>
+    </div>
+   
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    button:hover{
+        background-color:blue;
+        cursor:pointer;
+    }
+     /* li:first-child{
+        background-color:pink;
+        font-weight:bold;
+        font-size:50px
+    }
+    li:last-child{
+        color:green;
+    }  */
+    li:nth-child(3){
+        background-color:purple;
+    }
+    li:nth-child(even){
+        background-color:brown;
+    }
+     p:first-of-type{
+        color:yellow;
+     }
+     p:last-of-type{
+        background-color:orange;
+     }
+    p:nth-of-type(2){
+        font-size:50 px;
+        background-color: darkcyan;
+ }
+
+ /* input type="checkbox" checked{
+    outline: 2px;
+    border:solid;
+    color: lime;
+ } */
+  input[type]{
+    accent-color:rgb(0, 128, 17);
+    } 
+
+
+input:checked {
+  outline: 1px solid red;}
+    </style>
+</head>
+<body>
+    <h2>Click me i ama hover</h2>
+    <!-- hover -->
+     <button>Hover me</button>
+         <!-- First last Nth child -->
+          <ul>
+            <li>paragraph 1</li>
+            <li>paragraph 2</li>
+            <li>paragraph 3</li>
+            <li>paragraph 4</li>
+          </ul>
+          <!-- first of type last of type nth of  type -->
+           <div>
+            <p>hi</p>
+            <p>hello</p>
+            <p>i am sailaja</p>
+            <p>how are you </p>
+           </div>
+           <!-- checked -->
+            <label>
+                <input type="checkbox" checked>
+            </label>
+</body>
+</html>

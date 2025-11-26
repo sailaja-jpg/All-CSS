@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /* <!-- 1.select all elements having attributes types --> */
+input[type]{
+    accent-color:rgb(0, 128, 17);
+}
+/* 2.selecting only input type of text */
+input[type="text"]
+
+{
+   color:violet; 
+}
+/* 3.selecting only input type of password */
+input[type="password"]
+{
+    color:rgb(38, 0, 128);
+}  
+
+/* 4.select links with https */
+/* a[href $=".https"]{
+  text-decoration-line: overline;
+  color:aqua;
+} */
+/* select links with .com */
+  
+  /* a[href $=".com"]{
+    text-decoration:dotted;
+    color:aqua;
+  } */
+  a[href^="https"]{
+    text-decoration-line: overline;
+    text-decoration-style:dotted;
+    color:rgb(0, 255, 76);
+  }
+
+  a[href $=".com"]{
+    text-decoration-line: overline;
+    text-decoration-style:dotted;
+    color:rgb(205, 58, 50);     
+    /* output balanace */
+  }
+  
+
+  </style>
+</head>
+<body>
+    <h2>Attributes selectors</h2>
+    <form>
+        <input type="text" placeholder="enter name"><br>
+         <input type="password" placeholder="enter password"><br>
+          <input type="checkbox" >REMIND<br>
+
+    </form>
+    <P>
+        LINKS:
+    </P>
+    <a href="https://agency.gov/help/side.html">C:\Users\bkr21\Desktop\teks academy\css\fontsizeproperty.html</a><br>
+    <a href="https://www.instagram.com/">https://www.instagram.com/ </a>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            height: 200px;
+            width:300px;
+            display:flex;
+            justify-content:center;
+            align-items:start;
+            flex-direction: row;
+            flex-wrap:wrap;
+            align-content:space-around;
+            gap: 20px 30px;
+            background-color: aqua;
+
+        }
+        /* flex grow flex shrink flex basis flex order align self */
+       
+.flex{
+    background-color: blue;
+    
+            color:azure;
+            text-align:center;
+            font-size: 25px;
+            padding:20px;
+            border-radius:25px;
+}
+
+
+        .item1{
+            height: 20px;
+            width:10px;
+            background-color: coral;
+            
+    order:2;
+    align-self: baseline;
+    
+    /* flex-basis:300px; */
+     flex-grow:2; 
+
+
+}
+            .item2{
+               order:3;
+                flex-shrink:2; 
+               /* flex-basis:30px; */
+            }
+
+            .item3    {
+                order:4
+                
+                }
+                .item4{
+                    order:5
+                    flex-shrink:1
+                }
+                .item5{
+                    order:1
+                }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="item item1"> item1</div>
+        <div class="flex item2"> item2</div>
+        <div class="flex item3"> item3</div>
+        <div class="flex item4"> item4</div>
+        <div class="flex item5"> item5</div>
+    </div>
+</body>
+</html>

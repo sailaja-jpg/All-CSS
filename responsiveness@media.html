@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media screen and (min-width:0px) and (max-width:400px)
+        {
+            h1::after{
+                content:"Mobile view";
+
+            }
+            body{
+                background-color: rgb(0, 128, 38);
+            }
+        }
+        @media screen and (min-width:400px) and (max-width:500px){
+            h1::after{
+                content:"Tablet view";
+            }
+            body{
+                background-color: blue;
+            }
+        }
+        /* @media screen and (min-width:900px) and (max-width:1000px){
+        h1::after{
+            content:"laptop view";
+        }
+        body{
+            background-color: cyan;
+        }
+    } */
+     @media screen and (min-width:500px) and (max-width:600px){
+            h1::after{
+                content:"laptop view";
+            }
+            body{
+                background-color: rgb(132, 21, 108);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>i am view</h1>
+    
+</body>
+</html>

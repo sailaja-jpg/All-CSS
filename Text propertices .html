@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text properties</title>
+    <style>
+        /* Text Color */
+        h1{
+            color:green;
+
+        }
+        /* text align */
+        h2{
+            text-align:right;
+        }
+        /* text transform */
+        h3{
+            text-transform:capitalize;
+            /*can use lowercase for  */
+            color:aquamarine;
+            /* text-align:right; */
+            text-align:end;
+        }
+        p{
+             text-decoration-line:line-through; 
+            /* //mandatory */ 
+            /* text-decoration-style:dashed; */
+            text-decoration-style:double;
+            text-decoration-color:aquamarine;
+        }
+        h4{
+            text-indent:5%
+        }
+        h5{
+           text-wrap:nowrap;
+            letter-spacing: 5.5px;
+            word-spacing: 20px;
+            line-height: 20px;  
+            /* wrap and shadow */
+            text-shadow:2px 2px #FF0000;
+        }
+        .wrap {
+  text-wrap: wrap;
+}
+
+.nowrap {
+  text-wrap: nowrap;
+}
+
+.balance {
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: 2rem;
+  font-family: sans-serif;
+}
+
+    </style>
+</head>
+<body>
+<h1>HI I AM TEXT COLOR PROPERTY</h1>
+<h2>I AM TEXT ALIGN PROPERTY OF TEXT</h2>
+<h3>i am text transform changes to upper</h3>
+ <p> I am text decoartion property</p>   
+ <h4> HI IAM  TEXT INDENT PROPERTY</h4>
+ <!-- wrappin means come in second line otherwise overfloew -->
+ <h5>Text wrap Property Lorem ipsum dolor, sit amet consectetur adipisicing elit. At repellat quo suscipit in! Magni aspernatur rem sint dicta pariatur autem voluptatem, obcaecati minus recusandae, amet error fugiat dolor, itaque impedit.</h5>
+ <h2 class="wrap" contenteditable="true">
+  The default behavior; the text in the heading wraps "normally"
+</h2>
+
+<h2 class="nowrap" contenteditable="true">
+  In this case the text in the heading doesn't wrap, and overflows the container
+</h2>
+
+<h2 class="balance" contenteditable="true">
+  In this case the text in the heading is nicely balanced across lines
+</h2>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    /* div p{
+        color: aqua; */
+
+      /* div.parent>p{
+        color: rgb(205, 255, 218);
+     }  */
+     /* div+p{
+        color: chartreuse;
+    }  */
+     
+     /* div~p{
+        color: crimson;
+     } */
+      /* 
+       */
+     /* div.parent  h1+p{
+        color: blue;
+       } */
+h1+p{
+            color: fuchsia;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- decendent selector -->
+     <!-- direct child -->
+      <!-- adjacent selector -->
+       <!-- sibling selector -->
+
+     <div class="parent">
+        <h1> i am also h1 child</h1>
+        <h2> the following two ar e the direct childs and any number of childs can be direct child but it depends on tag if you give eg:h1 it will take all  h1 tags </h2>
+        <p> this is first paragraph</p>
+        <p> ia ma </p>
+        
+        
+         <section>
+            <div class="sibling">
+
+            <p>this is third paragraph(grand child)</p>
+            </div>
+            <p> adjacent sibling first child after div</p></section>
+            <!-- first second output upto here -->
+
+      </div>   
+      <!-- <div>
+        <p> this is div section</p>
+      </div>
+      <p> i should get  only for adjacent sibling selector because i am the first element after the div element and i should also get for general sibling selector applied</p>
+      <p> i should get when general sibling selector because general sibling selector means to get all the childs after div element </p>
+      <code>some code<c/ode>
+<p> i should also get for general sibling selector</p> -->
+
+
+    
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height:300px;
+            width:300;
+            background-color: orange;
+            margin-top:40px;
+            justify-content:center;
+            align-items:center;
+            display:flex;
+            animation-name:fadeIn, slide,rainbow,transformEffect;
+            animation-delay: 1s,2s,3s,4s;
+            animation-duration: 1s,2s,3s,4s;
+            transition-timing-function: ease,ease-in,ease-in-out,ease-out;
+
+
+        }
+        @keyframes fadeIn{
+            from{opacity:0.5;}
+            to{opacity:0.8}
+        /* }
+        @keyframes slide{
+            0%{transform:scale(10 15)}
+        } */
+        /* @keyframes rainbow{
+            24%{box-shadow:2 3 10px red;}
+            25%{box-shadow:4 5 10px green;} */
+
+        }
+    </style>
+
+</head>
+<body>
+    <h2> Hi I am animation bearing property</h2>
+    <div class="box">Animation</div>
+    
+</body>
+</html>
